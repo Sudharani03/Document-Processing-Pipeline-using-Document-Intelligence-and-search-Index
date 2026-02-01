@@ -1,0 +1,39 @@
+azure_blob:
+    connection_string: ""
+    container_name: ""
+
+AzureWebJobsStorage: ""
+    
+postgres:
+  connection_string: ""
+
+unstructured:
+  url: ""
+  api_key: ""
+
+document_intelligence:
+  di_endpoint: ""
+  di_key: ""
+  model_id: "prebuilt-layout"
+
+azure_openai:
+  AZURE_OPENAI_CHAT_ENDPOINT: ""
+  AZURE_OPENAI_CHAT_KEY: ""
+  AZURE_OPENAI_EMBEDDING_DEPLOYMENT: ""    # or your embedding deployment name
+  AZURE_OPENAI_EMBEDDING_MODEL: ""
+  AZURE_OPENAI_EMBEDDING_DIMENSIONS:          # set to your model dims (e.g. 1536, 3072)
+  AZURE_OPENAI_VERSION: ""
+
+azure_search:
+  AZURE_SEARCH_SERVICE_ENDPOINT: ""        # e.g. my-search-service
+  AZURE_SEARCH_API_KEY: ""
+  AZURE_SEARCH_INDEX_NAME: ""                     # name for the search index
+
+azure:
+  tenant_id: ""
+  client_id: ""
+  client_secret: ""
+
+
+
+
