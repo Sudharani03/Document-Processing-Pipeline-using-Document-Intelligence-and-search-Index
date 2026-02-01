@@ -3,7 +3,7 @@
 This repository contains an end-to-end, event-driven **document extraction, processing, embedding, and indexing pipeline** built using **Azure serverless services**.  
 The pipeline enables **hybrid search (keyword + vector search)** over heterogeneous document formats using **Azure Document Intelligence**, **Azure Functions**, **Azure Blob Storage**, and **Azure AI Search**.
 
----
+
 
 ## High-Level Overview
 
@@ -20,7 +20,7 @@ The pipeline enables **hybrid search (keyword + vector search)** over heterogene
 - Vector embeddings
 - Hybrid-search–enabled Azure AI Search index
 
----
+
 
 ## Architecture & Processing Flow
 
@@ -55,7 +55,7 @@ The pipeline is fully **event-driven** using Azure Blob Storage triggers.
     - Document metadata (file name, page number, etc.)
   - Enables **hybrid search (keyword + vector)**
 
----
+
 
 ## Azure Services Used
 
@@ -65,7 +65,7 @@ The pipeline is fully **event-driven** using Azure Blob Storage triggers.
 - **Azure AI Search** – Indexing and hybrid search
 - **Azure OpenAI / Embedding Model** – Vector embedding generation
 
----
+
 
 ## Configuration
 
@@ -79,7 +79,7 @@ Update this file with:
 
 Refer to `config.yaml` for the required configuration fields.
 
----
+
 
 ## How to Execute the Pipeline
 
@@ -90,25 +90,25 @@ Ensure you have an Azure subscription with the following services provisioned:
 - Azure Functions
 - Azure AI Search
 
----
+
 
 ### 2. Update Configuration
 - Fill in all required values in `config.yaml`
 
----
+
 
 ### 3. Deploy Function Apps
 1. Install the **Azure Resources** extension in VS Code
 2. Sign in and select your Azure subscription
 3. Deploy the Function App code using the **Deploy to Function App** option in VS Code
 
----
+
 
 ### 4. Trigger the Pipeline
 - Upload a ZIP file containing documents to the configured Blob container
 - This automatically triggers the entire pipeline
 
----
+
 
 ### 5. Monitor Execution
 - Monitor logs for each Function App via:
@@ -120,7 +120,7 @@ Ensure you have an Azure subscription with the following services provisioned:
   - Document Intelligence extraction
   - Indexing and embedding
 
----
+
 
 ### 6. Verify Output
 - Navigate to **Azure AI Search**
@@ -130,7 +130,7 @@ Ensure you have an Azure subscription with the following services provisioned:
   - Vector embeddings
 - The index is now ready for **hybrid search queries**
 
----
+
 
 ## Key Features
 
@@ -141,7 +141,7 @@ Ensure you have an Azure subscription with the following services provisioned:
 - Hybrid keyword + vector search
 - Fully scalable using Azure managed services
 
----
+
 
 ## Notes & Best Practices
 
@@ -150,4 +150,3 @@ Ensure you have an Azure subscription with the following services provisioned:
 - Add retry logic for external service calls if required
 - Index naming can be customized per document batch
 
----
