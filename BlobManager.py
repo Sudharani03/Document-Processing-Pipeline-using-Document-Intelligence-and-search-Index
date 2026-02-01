@@ -2,8 +2,7 @@ from azure.storage.blob import BlobServiceClient
 import logging
 import os
  
- 
-blob_connection_string = ""
+
  
  
 class AzureBlobConnector:

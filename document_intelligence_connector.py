@@ -30,12 +30,12 @@ class DocumentIntelligenceConnector:
 
         self.endpoint = doc_cfg["di_endpoint"]
         self.api_key = doc_cfg["di_key"]
-        # self.api_version = doc_cfg.get("api_version", "2024-12-01-preview")
+      
 
         self.client = DocumentIntelligenceClient(
             endpoint=self.endpoint,
             credential=AzureKeyCredential(self.api_key),
-            # api_version=self.api_version
+            
         )
         
 

@@ -92,15 +92,6 @@ class ZipExtractionAndConversion:
                 pdf.multi_cell(0, 10, text)
                 pdf.output(output_path)
 
-            # elif ext == ".docx":
-            #     doc = Document(input_path)
-            #     pdf = FPDF()
-            #     pdf.add_page()
-            #     pdf.set_font("Helvetica", size=12)
-            #     for para in doc.paragraphs:
-            #         text = para.text.encode("utf-8", errors="ignore").decode("utf-8")
-            #         pdf.multi_cell(0, 8, text)
-            #     pdf.output(output_path)
             
             elif ext == ".docx":
                 return self.convert_docx_to_pdf(input_path, output_path)
@@ -130,13 +121,6 @@ class ZipExtractionAndConversion:
         uploads results to output folder in same container.
         """
 
-        # Determine project_id from the blob path convention
-        # Example blob_name: input_zip_files/12345/mydata.zip
-        # parts = blob_name.split("/")
-        # if len(parts) < 3:
-        #     raise ValueError(f"Unexpected blob path format: {blob_name}")
-        # project_id = parts[1]  # input_zip_files/{project_id}/<zipfile>
-        # project_id = "CCCP"
 
         with tempfile.TemporaryDirectory() as tmp_dir:
             zip_path = os.path.join(tmp_dir, os.path.basename(blob_name))

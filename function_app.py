@@ -6,7 +6,6 @@ import json
 from azure.storage.blob import BlobServiceClient
 import yaml
 from zip_extraction_and_conversion import ZipExtractionAndConversion
-# from document_intelligence_connector import DocumentIntelligenceProcessor, DocumentIntelligenceConnector
 from document_intelligence import DocumentIntelligenceProcessor
 from document_indexer import DocumentIndexer, parse_documents
 
